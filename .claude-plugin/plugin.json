@@ -1,0 +1,6 @@
+{
+  "name": "xiaobai",
+  "description": "通俗中文解释模式：激活后用大白话解释 Claude Code 的每一步操作，无需任何编程基础也能看懂",
+  "version": "1.0.0",
+  "license": "MIT"
+}
